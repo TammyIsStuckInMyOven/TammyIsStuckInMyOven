@@ -3,6 +3,7 @@
 Biology undergraduate at the **University of Calgary** and developer building clean web apps, automation tools, and practical scripts.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-abdullahalzubaidi.vercel.app-0b1020?style=flat-square&logo=vercel&logoColor=white)](https://abdullahalzubaidi.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdulla_Al_Zubaidi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulla-al-zubaidi-732852298/)
 [![GitHub](https://img.shields.io/badge/GitHub-TammyIsStuckInMyOven-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/TammyIsStuckInMyOven)
 
 ---
@@ -16,7 +17,7 @@ Biology undergraduate at the **University of Calgary** and developer building cl
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
@@ -29,9 +30,3 @@ Biology undergraduate at the **University of Calgary** and developer building cl
 | [**sudo-proxy**](https://github.com/TammyIsStuckInMyOven/sudo-proxy) | Multi-platform CORS reverse proxy with header rewriting and optional Cloudflare Turnstile + JWT protection. | TypeScript, Nitro, H3, Docker |
 | [**Discord-Bot-main**](https://github.com/TammyIsStuckInMyOven/Discord-Bot-main) | Auto-sharded Discord.js v14 server management bot with 30+ modules covering moderation, music, economy, and utilities. | Node.js, Discord.js, MongoDB |
 | [**rotmgskinslib**](https://github.com/TammyIsStuckInMyOven/rotmgskinslib) | Curated sprite library of 1,385 Realm of the Mad God character skins organized with predictable ID/class filenames. | PNG Assets, Static Web |
-
----
-
-### GitHub Stats
-
-![Abdullah's GitHub stats](https://github-readme-stats.vercel.app/api?username=TammyIsStuckInMyOven&show_icons=true&theme=transparent&hide_border=true)
