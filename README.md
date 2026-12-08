@@ -26,7 +26,8 @@ Biology undergraduate at the **University of Calgary** and developer building cl
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| [**websites-fire**](https://github.com/TammyIsStuckInMyOven/websites-fire) | Personal portfolio web app featuring smooth section navigation, responsive dark/light styling, and Formspree integration. | React, TypeScript, Vite, Tailwind CSS |
+| [**drivebox**](https://github.com/TammyIsStuckInMyOven/drivebox) | Zero-compression private file host & clip uploader backed by Google Drive (5 TB) with KV short links, Discord embeds, expiring links, and an admin key manager. | TypeScript, Cloudflare Workers, KV, Drive API |
+| [**websites-fire**](https://github.com/TammyIsStuckInMyOven/websites-fire) | Minimal personal portfolio web app with dark/light mode and verified academic/project showcase. | React, TypeScript, Vite, Tailwind CSS |
 | [**sudo-proxy**](https://github.com/TammyIsStuckInMyOven/sudo-proxy) | Multi-platform CORS reverse proxy with header rewriting and optional Cloudflare Turnstile + JWT protection. | TypeScript, Nitro, H3, Docker |
 | [**Discord-Bot-main**](https://github.com/TammyIsStuckInMyOven/Discord-Bot-main) | Auto-sharded Discord.js v14 server management bot with 30+ modules covering moderation, music, economy, and utilities. | Node.js, Discord.js, MongoDB |
 | [**rotmgskinslib**](https://github.com/TammyIsStuckInMyOven/rotmgskinslib) | Curated sprite library of 1,385 Realm of the Mad God character skins organized with predictable ID/class filenames. | PNG Assets, Static Web |
