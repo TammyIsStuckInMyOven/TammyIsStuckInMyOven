@@ -2,7 +2,7 @@
 
 Biology undergraduate at the **University of Calgary** and developer building clean web apps, automation tools, and practical scripts.
 
-[![Portfolio](https://img.shields.io/static/v1?label=Portfolio&message=abdullahalzubaidi.vercel.app&color=2563EB&style=flat-square&logo=vercel&logoColor=white)](https://abdullahalzubaidi.vercel.app)
+[![Portfolio](https://img.shields.io/static/v1?label=Portfolio&message=abdullah.idwhatname.workers.dev&color=2563EB&style=flat-square&logo=cloudflareworkers&logoColor=white)](https://abdullah.idwhatname.workers.dev)
 [![LinkedIn](https://img.shields.io/static/v1?label=LinkedIn&message=Abdulla%20Al%20Zubaidi&color=0A66C2&style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulla-al-zubaidi-732852298/)
 [![GitHub](https://img.shields.io/static/v1?label=GitHub&message=TammyIsStuckInMyOven&color=24292F&style=flat-square&logo=github&logoColor=white)](https://github.com/TammyIsStuckInMyOven)
 
