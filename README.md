@@ -1,32 +1,80 @@
-# Hi, I'm Abdullah Al Zubaidi
+<p align="center">
+  <a href="https://abdulla.one">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+      <img alt="Abdullah Al Zubaidi — BSc Biological Sciences at University of Calgary" src="./assets/hero-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-Biology undergraduate at the **University of Calgary** building clean web apps, interactive tools, and campus utilities.
+<p align="center">
+  <a href="https://abdulla.one"><code>abdulla.one</code></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/abdulla-al-zubaidi-732852298/"><code>linkedin</code></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:abdullaaqeelalzubaidi@gmail.com"><code>email</code></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/TammyIsStuckInMyOven/websites-fire"><code>portfolio source</code></a>
+</p>
 
-[![Portfolio](https://img.shields.io/static/v1?label=Portfolio&message=abdulla.one&color=2563EB&style=flat-square&logo=cloudflareworkers&logoColor=white)](https://abdulla.one)
-[![LinkedIn](https://img.shields.io/static/v1?label=LinkedIn&message=Abdulla%20Al%20Zubaidi&color=0A66C2&style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulla-al-zubaidi-732852298/)
-[![GitHub](https://img.shields.io/static/v1?label=GitHub&message=TammyIsStuckInMyOven&color=24292F&style=flat-square&logo=github&logoColor=white)](https://github.com/TammyIsStuckInMyOven)
+<br />
 
----
+<p align="center">
+  <a href="https://abdulla.one/tunnels/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-tunnels-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-tunnels-light.svg" />
+      <img alt="tunnels — UCalgary indoor walking guide" src="./assets/card-tunnels-dark.svg" width="48.5%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://abdulla.one/koi/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-koi-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-koi-light.svg" />
+      <img alt="koi — reaction, aim, memory and tracking games" src="./assets/card-koi-dark.svg" width="48.5%" />
+    </picture>
+  </a>
+</p>
 
-### Featured Projects
+<p align="center">
+  <a href="https://abdulla.one/drivebox">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-drivebox-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-drivebox-light.svg" />
+      <img alt="drivebox — private clip and file host" src="./assets/card-drivebox-dark.svg" width="48.5%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://abdulla.one/thin/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-thin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-thin-light.svg" />
+      <img alt="thin section — mitosis microscope game" src="./assets/card-thin-dark.svg" width="48.5%" />
+    </picture>
+  </a>
+</p>
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**tunnels**](https://github.com/TammyIsStuckInMyOven/tunnels) · [live](https://abdulla.one/tunnels/) | UCalgary indoor walking guide with on-device camera sign reading, live library room availability, food, and student study spots. | JavaScript, Cloudflare Workers, Canvas, Tesseract.js |
-| [**koi**](https://github.com/TammyIsStuckInMyOven/koi) · [live](https://abdulla.one/koi/) | Six short reaction, aim, memory, and tracking games with server-verified global leaderboards and a procedural koi pond. | TypeScript, Cloudflare Workers, D1, WebSockets, Canvas |
-| [**drivebox**](https://github.com/TammyIsStuckInMyOven/drivebox) · [live](https://abdulla.one/drivebox) | Private clip & file host backed by Google Drive with resumable uploads, clip editing, short links, and Discord embeds. | TypeScript, Cloudflare Workers, KV, Drive API |
-| [**thin-section**](https://github.com/TammyIsStuckInMyOven/thin-section) · [live](https://abdulla.one/thin/) | Mitosis microscope game — spot the right stage of the cell cycle across illustrated onion root tip slides. | JavaScript, Canvas, Cloudflare Workers |
-| [**websites-fire**](https://github.com/TammyIsStuckInMyOven/websites-fire) · [live](https://abdulla.one) | Minimal personal portfolio featuring a 5,200-particle DNA-to-butterfly Canvas animation. | React, TypeScript, Vite, Tailwind CSS |
+<p align="center">
+  <sub>
+    source:&nbsp;
+    <a href="https://github.com/TammyIsStuckInMyOven/tunnels">tunnels</a> ·
+    <a href="https://github.com/TammyIsStuckInMyOven/koi">koi</a> ·
+    <a href="https://github.com/TammyIsStuckInMyOven/drivebox">drivebox</a> ·
+    <a href="https://github.com/TammyIsStuckInMyOven/thin-section">thin-section</a> ·
+    <a href="https://github.com/TammyIsStuckInMyOven/websites-fire">websites-fire</a>
+  </sub>
+</p>
 
----
+<br />
 
-### Tech Stack
+<p align="center">
+  <sub>
+    <code>TypeScript</code> · <code>JavaScript</code> · <code>Python</code> · <code>React</code> · <code>Node.js</code> · <code>Cloudflare Workers</code> · <code>Canvas</code>
+  </sub>
+</p>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<p align="center">
+  <sub><code>(=-ω-=)</code></sub>
+</p>
