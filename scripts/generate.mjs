@@ -378,46 +378,22 @@ const cards = [
     `,
   },
   {
-    id: 'thin',
-    title: 'thin section',
-    path: 'abdulla.one/thin',
-    line1: 'Mitosis microscope game — spot the',
-    line2: 'cell cycle stage in onion root tips.',
-    stack: 'JavaScript · Canvas · Workers',
+    id: 'neko',
+    title: 'neko fps',
+    path: 'abdulla.one/neko',
+    line1: 'A tiny Windows FPS counter with a',
+    line2: 'reactive cat and per-game profiles.',
+    stack: 'C++ / Windows / PresentMon',
     art: (c) => `
-      <!-- Microscope field circle -->
-      <circle cx="60" cy="58" r="44" fill="none" stroke="${c.slateDim}" stroke-width="1.3"/>
-      <circle cx="60" cy="58" r="37" fill="none" stroke="${c.slateDim}" stroke-width="0.7" stroke-dasharray="2 4" opacity="0.6"/>
-      <!-- Surrounding plant cell walls -->
-      <g fill="none" stroke="${c.slate}" stroke-width="1" opacity="0.45">
-        <rect x="30" y="30" width="22" height="18" rx="3"/>
-        <rect x="55" y="28" width="26" height="16" rx="3"/>
-        <rect x="26" y="51" width="20" height="24" rx="3"/>
-        <rect x="74" y="47" width="20" height="25" rx="3"/>
-        <rect x="34" y="78" width="24" height="15" rx="3"/>
-        <rect x="61" y="75" width="24" height="16" rx="3"/>
-      </g>
-      <!-- Interphase nuclei in neighbor cells -->
-      <g fill="${c.slate}" opacity="0.45">
-        <circle cx="41" cy="39" r="3.2"/>
-        <circle cx="68" cy="36" r="3.2"/>
-        <circle cx="36" cy="63" r="3.2"/>
-        <circle cx="84" cy="59" r="3.2"/>
-      </g>
-      <!-- Highlighted center cell in metaphase -->
-      <rect x="49" y="47" width="22" height="25" rx="4" fill="none" stroke="${c.gold}" stroke-width="1.6"/>
-      <!-- Spindle fibers + aligned metaphase chromosomes -->
-      <g stroke="${c.gold}" stroke-width="0.7" opacity="0.45">
-        <line x1="60" y1="50" x2="54" y2="59.5"/>
-        <line x1="60" y1="50" x2="66" y2="59.5"/>
-        <line x1="60" y1="69" x2="54" y2="59.5"/>
-        <line x1="60" y1="69" x2="66" y2="59.5"/>
-      </g>
-      <g stroke="${c.ivory}" stroke-width="2" stroke-linecap="round" class="glow">
-        <line x1="53" y1="59.5" x2="57" y2="59.5"/>
-        <line x1="58.5" y1="59.5" x2="61.5" y2="59.5"/>
-        <line x1="63" y1="59.5" x2="67" y2="59.5"/>
-      </g>
+      <!-- Floating FPS overlay -->
+      <rect x="10" y="27" width="100" height="57" rx="8" fill="${c.bg}" stroke="${c.slateDim}" stroke-width="1.2"/>
+      <circle cx="25" cy="41" r="2.5" fill="${c.gold}" class="glow"/>
+      <text x="60" y="48" text-anchor="middle" fill="${c.ivory}" font-family="${FONT_MONO}" font-size="11">(=^.^=)</text>
+      <text x="54" y="68" text-anchor="end" fill="${c.gold}" font-family="${FONT_MONO}" font-size="12" font-weight="600">238</text>
+      <text x="58" y="68" fill="${c.slate}" font-family="${FONT_MONO}" font-size="8">FPS</text>
+      <path d="M18 99h12m5 0h8m5 0h17m5 0h10m5 0h7" fill="none" stroke="${c.slateDim}" stroke-width="2" stroke-linecap="round"/>
+      <path d="M18 99h12m5 0h8m5 0h17m5 0h10" fill="none" stroke="${c.gold}" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+      <circle cx="80" cy="99" r="3.2" fill="${c.ivory}" class="glow"/>
     `,
   },
 ]

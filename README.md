@@ -47,11 +47,11 @@
     </picture>
   </a>
   &nbsp;
-  <a href="https://abdulla.one/thin/">
+  <a href="https://abdulla.one/neko/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-thin-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-thin-light.svg" />
-      <img alt="thin section — mitosis microscope game" src="./assets/card-thin-dark.svg" width="48.5%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-neko-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-neko-light.svg" />
+      <img alt="Neko FPS - a Windows FPS counter with a reactive cat" src="./assets/card-neko-dark.svg" width="48.5%" />
     </picture>
   </a>
 </p>
@@ -62,7 +62,7 @@
     <a href="https://github.com/TammyIsStuckInMyOven/tunnels">tunnels</a> ·
     <a href="https://github.com/TammyIsStuckInMyOven/koi">koi</a> ·
     <a href="https://github.com/TammyIsStuckInMyOven/drivebox">drivebox</a> ·
-    <a href="https://github.com/TammyIsStuckInMyOven/thin-section">thin-section</a> ·
+    <a href="https://github.com/TammyIsStuckInMyOven/neko-fps">neko-fps</a> ·
     <a href="https://github.com/TammyIsStuckInMyOven/websites-fire">websites-fire</a>
   </sub>
 </p>

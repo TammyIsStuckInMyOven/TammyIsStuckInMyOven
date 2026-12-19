@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 148" width="436" height="148" role="img" aria-label="neko fps — A tiny Windows FPS counter with a reactive cat and per-game profiles.">
+  <defs>
+    <clipPath id="clip-neko"><rect x="0.5" y="0.5" width="435" height="147" rx="12"/></clipPath>
+  </defs>
+  <style>
+    .title { font: 600 17px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #18181b; letter-spacing: -0.3px; }
+    .path  { font: 400 11.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #9a6520; }
+    .desc  { font: 400 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #52525b; }
+    .stack { font: 400 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #71717a; }
+    @keyframes blink { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    @keyframes ripple { 0% { r: 8px; opacity: 0.65; } 100% { r: 30px; opacity: 0; } }
+    .glow { animation: blink 3.8s ease-in-out infinite; }
+    .rip1 { animation: ripple 4.2s ease-out infinite; }
+    .rip2 { animation: ripple 4.2s ease-out 2.1s infinite; }
+  </style>
+  <g clip-path="url(#clip-neko)">
+    <rect width="436" height="148" fill="#fafafa"/>
+    <!-- Right mini artwork -->
+    <g transform="translate(308 16)">
+      <!-- Floating FPS overlay -->
+      <rect x="10" y="27" width="100" height="57" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <circle cx="25" cy="41" r="2.5" fill="#9a6520" class="glow"/>
+      <text x="60" y="48" text-anchor="middle" fill="#3f3f46" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">(=^.^=)</text>
+      <text x="54" y="68" text-anchor="end" fill="#9a6520" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">238</text>
+      <text x="58" y="68" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8">FPS</text>
+      <path d="M18 99h12m5 0h8m5 0h17m5 0h10m5 0h7" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+      <path d="M18 99h12m5 0h8m5 0h17m5 0h10" fill="none" stroke="#9a6520" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+      <circle cx="80" cy="99" r="3.2" fill="#3f3f46" class="glow"/>
+    </g>
+    <!-- Left editorial copy -->
+    <text x="24" y="38" class="title">neko fps</text>
+    <text x="24" y="56" class="path">abdulla.one/neko</text>
+    <text x="24" y="83" class="desc">A tiny Windows FPS counter with a</text>
+    <text x="24" y="101" class="desc">reactive cat and per-game profiles.</text>
+    <text x="24" y="127" class="stack">C++ / Windows / PresentMon</text>
+  </g>
+  <rect x="0.5" y="0.5" width="435" height="147" rx="12" fill="none" stroke="#e4e4e7"/>
+</svg>
